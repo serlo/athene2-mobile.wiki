@@ -1,1 +1,1 @@
-* [http://docs.serlomobileapi.apiary.io/](API Docs)
+* [API Docs](http://docs.serlomobileapi.apiary.io/)
